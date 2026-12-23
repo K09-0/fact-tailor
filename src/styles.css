@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Newsreader", ui-serif, Georgia, serif;
+  --color-paper: #f4f0e8;
+  --color-ink: #1c1915;
+  --color-muted: #6b645b;
+  --color-line: #e4ddd2;
+  --color-card: #fffdf8;
+  --color-accent: #0e6b56;
+  --color-accent-ink: #f3faf7;
+  --color-warn: #8a3b12;
+  --color-warn-bg: #f8ebe3;
+  --radius-card: 1rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation: none !important;
+      transition: none !important;
+    }
+  }
+}
